@@ -1,0 +1,25 @@
+# Android/IDE
+*.iml
+.gradle
+/build/
+captures/
+.idea/
+.vscode/
+
+# Local config
+local.properties
+
+# Signing keys
+/app/*.keystore
+*.jks
+
+# Generated files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase (optional: google-services.json is safe to commit, but if you treat it as config you can ignore it)
+/google-services.json
